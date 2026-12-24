@@ -1,0 +1,7 @@
+随包语音的来源和许可
+
+全部 mp3 都是电脑合成的西班牙本土西语（es-ES），不是真人录音。
+女声：Sharvard 语音库，爱丁堡大学，CC BY 3.0，https://datashare.ed.ac.uk/handle/10283/574 （有改动：用它训练的模型合成新句子，部分调过音高）
+男声：DaveFX 语音库，CC0，https://github.com/NabuCasa/voice-datasets
+合成模型：Piper（es_ES-sharvard-medium、es_ES-davefx-medium），用 sherpa-onnx 运行
+每个文件的时长、大小、用到的声音和校验值：源码包里的 AUDIO_MANIFEST.csv
