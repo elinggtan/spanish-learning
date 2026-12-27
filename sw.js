@@ -1,5 +1,5 @@
 // 只管理本项目路径下、以 PRE 开头的缓存；别的网站（包括同域名下的）一概不碰
-const PRE = "sj3|" + new URL("./", self.location).pathname + "|", C = PRE + "e763ef27", AUD = PRE + "audio", ROOT = new URL("./", self.location).href;
+const PRE = "sj3|" + new URL("./", self.location).pathname + "|", C = PRE + "0c51c2da", AUD = PRE + "audio", ROOT = new URL("./", self.location).href;
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(["./", "./index.html"].map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });
 async function sweep() {
   for (const k of await caches.keys()) {
